@@ -1,0 +1,14 @@
+{
+  "北京": {
+    "temperature": "5°C - 15°C",
+    "condition": "多云",
+    "humidity": "45%",
+    "wind": "东北风 3级"
+  },
+  "上海": {
+    "temperature": "12°C - 20°C",
+    "condition": "小雨",
+    "humidity": "75%",
+    "wind": "东南风 2级"
+  }
+}

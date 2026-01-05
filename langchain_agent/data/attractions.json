@@ -1,0 +1,62 @@
+{
+  "北京": [
+    {
+      "name": "故宫博物院",
+      "description": "中国明清两代的皇家宫殿，世界文化遗产",
+      "ticket_price": 60,
+      "recommended_duration": "3-4小时",
+      "category": "历史文化"
+    },
+    {
+      "name": "长城（八达岭）",
+      "description": "中国古代伟大的防御工程，世界七大奇迹之一",
+      "ticket_price": 40,
+      "recommended_duration": "4-5小时",
+      "category": "自然风光"
+    },
+    {
+      "name": "天坛公园",
+      "description": "明清两代皇帝祭祀天神的场所，建筑精美",
+      "ticket_price": 35,
+      "recommended_duration": "2-3小时",
+      "category": "历史文化"
+    },
+    {
+      "name": "颐和园",
+      "description": "清朝皇家园林，中国古典园林艺术的杰作",
+      "ticket_price": 50,
+      "recommended_duration": "3-4小时",
+      "category": "园林艺术"
+    }
+  ],
+  "上海": [
+    {
+      "name": "外滩",
+      "description": "上海标志性景观，万国建筑博览群",
+      "ticket_price": 0,
+      "recommended_duration": "2-3小时",
+      "category": "城市风光"
+    },
+    {
+      "name": "东方明珠塔",
+      "description": "上海地标性建筑，可俯瞰全城美景",
+      "ticket_price": 220,
+      "recommended_duration": "2-3小时",
+      "category": "现代景观"
+    },
+    {
+      "name": "豫园",
+      "description": "明代私家园林，展现江南古典园林风格",
+      "ticket_price": 40,
+      "recommended_duration": "2-3小时",
+      "category": "园林艺术"
+    },
+    {
+      "name": "上海博物馆",
+      "description": "中国古代艺术博物馆，珍品众多",
+      "ticket_price": 0,
+      "recommended_duration": "3-4小时",
+      "category": "历史文化"
+    }
+  ]
+}

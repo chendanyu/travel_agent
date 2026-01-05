@@ -1,0 +1,62 @@
+{
+  "北京到上海": [
+    {
+      "flight_number": "CA1234",
+      "airline": "中国国航",
+      "departure_time": "08:00",
+      "arrival_time": "10:30",
+      "price": 850
+    },
+    {
+      "flight_number": "MU5678",
+      "airline": "东方航空",
+      "departure_time": "14:00",
+      "arrival_time": "16:30",
+      "price": 720
+    },
+    {
+      "flight_number": "CZ3456",
+      "airline": "南方航空",
+      "departure_time": "19:00",
+      "arrival_time": "21:30",
+      "price": 950
+    },
+    {
+      "flight_number": "HU7890",
+      "airline": "海南航空",
+      "departure_time": "21:00",
+      "arrival_time": "23:30",
+      "price": 680
+    }
+  ],
+  "上海到北京": [
+    {
+      "flight_number": "CA5678",
+      "airline": "中国国航",
+      "departure_time": "07:30",
+      "arrival_time": "10:00",
+      "price": 900
+    },
+    {
+      "flight_number": "MU1234",
+      "airline": "东方航空",
+      "departure_time": "13:00",
+      "arrival_time": "15:30",
+      "price": 780
+    },
+    {
+      "flight_number": "CZ9012",
+      "airline": "南方航空",
+      "departure_time": "18:00",
+      "arrival_time": "20:30",
+      "price": 880
+    },
+    {
+      "flight_number": "HU3456",
+      "airline": "海南航空",
+      "departure_time": "20:30",
+      "arrival_time": "23:00",
+      "price": 650
+    }
+  ]
+}
